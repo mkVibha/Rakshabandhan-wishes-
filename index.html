@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <!-- यह लाइन मोबाइल Responsiveness के लिए सबसे महत्वपूर्ण है -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>रक्षाबंधन की हार्दिक शुभकामनाएँ</title>
+    
+    <!-- सुंदर हिंदी फ़ॉन्ट के लिए -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Tiro Devanagari Hindi', serif;
+            background: radial-gradient(circle, #ff9a4f, #ff6b6b);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 15px; /* मोबाइल के लिए पैडिंग थोड़ी कम */
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .container {
+            background-color: rgba(255, 253, 248, 0.92);
+            padding: 25px 20px; /* मोबाइल के लिए पैडिंग एडजस्ट की गई */
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(87, 43, 9, 0.2);
+            text-align: center;
+            max-width: 550px;
+            width: 100%;
+            border: 3px solid #FFD700;
+            border-style: outset;
+        }
+        #greeting {
+            font-size: 2.8em; /* थोड़ा एडजस्ट किया हुआ साइज़ */
+            font-weight: bold;
+            color: #c0392b;
+            animation: divineGlow 2.5s ease-in-out infinite alternate;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+        @keyframes divineGlow {
+            from { text-shadow: 0 0 10px #FFD700, 0 0 20px #FFD700, 0 0 30px #ff9a4f; }
+            to { text-shadow: 0 0 20px #FFD700, 0 0 30px #ff6b6b, 0 0 40px #ff6b6b; }
+        }
+        .rakhi-gif {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            border: 4px solid #fff;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .welcome-text { font-size: 1.2em; color: #5e2c04; line-height: 1.6; }
+        .input-area { margin-top: 25px; }
+        #nameInput {
+            width: calc(100% - 24px);
+            padding: 14px;
+            border: 2px solid #e5a977;
+            border-radius: 12px;
+            font-size: 1.1em;
+            font-family: 'Tiro Devanagari Hindi', serif;
+            margin-bottom: 20px;
+            background-color: #fff;
+            color: #5e2c04;
+        }
+        #nameInput:focus { border-color: #c0392b; box-shadow: 0 0 10px rgba(192, 57, 43, 0.3); outline: none; }
+        
+        #whatsapp-share-btn {
+            background: linear-gradient(45deg, #25d366, #128c7e);
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Tiro Devanagari Hindi', serif;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        #whatsapp-share-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+        }
+        #whatsapp-share-btn svg { width: 28px; height: 28px; }
+
+        /* --- मोबाइल के लिए मीडिया क्वेरी --- */
+        @media (max-width: 480px) {
+            #greeting {
+                font-size: 2.4em; /* छोटे स्क्रीन पर शीर्षक का साइज़ कम */
+            }
+            .welcome-text {
+                font-size: 1.1em; /* छोटे स्क्रीन पर टेक्स्ट का साइज़ कम */
+            }
+            #whatsapp-share-btn {
+                font-size: 1.1em; /* बटन का साइज़ थोड़ा छोटा */
+                padding: 12px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- पहला विज्ञापन कोड -->
+        <div style="margin-bottom: 15px;">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : 'c79edfce3f16c1fa85e4a0603d946693',
+                    'format' : 'iframe',
+                    'height' : 50,
+                    'width' : 320,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/c79edfce3f16c1fa85e4a0603d946693/invoke.js"></script>
+        </div>
+
+        <h1 id="greeting">रक्षाबंधन की हार्दिक शुभकामनाएँ</h1>
+        <img src="rakshabandhan.gif" alt="रक्षाबंधन एनीमेशन" class="rakhi-gif">
+        <p class="welcome-text">इस पावन पर्व पर, अपनी शुभकामनाएँ एक विशेष और यादगार तरीके से भेजें।</p>
+
+        <div class="input-area">
+            <input type="text" id="nameInput" placeholder="अपना शुभ नाम यहाँ लिखें...">
+            
+            <button id="whatsapp-share-btn" onclick="shareOnWhatsApp()">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="white"><path d="M16.1,0A16,16,0,0,0,5.2,27.1L1,31l4.1-1.1A16,16,0,1,0,16.1,0ZM24.2,21.4c-.2-.1-1.3-.6-1.5-.7s-.4-.1-.5.1-.6.7-.7.8-.3.2-.5.1a6.3,6.3,0,0,1-2.3-1.4,7.1,7.1,0,0,1-1.6-2c-.2-.2,0-.4,0-.5s.2-.2.2-.3a1,1,0,0,0,0-.4c0-.1-.1-.3,0-.4s-.5-1.3-.7-1.7c-.2-.4-.4-.3-.5-.3h-.5c-.2,0-.4.1-.7.4s-1,1-1,2.3.6,2.7,1.7,3.9,2.7,1.9,4.4,2.6c.7.2,1.1.2,1.5.1.5-.1,1.3-.5,1.5-1s.2-1,.1-1.1C24.6,21.6,24.4,21.5,24.2,21.4Z"></path></svg>
+                <span>WhatsApp पर शेयर करें</span>
+            </button>
+            
+            <!-- दूसरा विज्ञापन कोड -->
+            <div style="margin-top: 20px;">
+                <script type="text/javascript">
+                    atOptions = {
+                        'key' : 'c79edfce3f16c1fa85e4a0603d946693',
+                        'format' : 'iframe',
+                        'height' : 50,
+                        'width' : 320,
+                        'params' : {}
+                    };
+                </script>
+                <script type="text/javascript" src="//www.highperformanceformat.com/c79edfce3f16c1fa85e4a0603d946693/invoke.js"></script>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // फायरक्रैकर फंक्शन पहले जैसा ही है
+        function launchFireworks() {
+            var duration = 8 * 1000;
+            var animationEnd = Date.now() + duration;
+            var defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+            function randomInRange(min, max) { return Math.random() * (max - min) + min; }
+            var interval = setInterval(function() {
+                var timeLeft = animationEnd - Date.now();
+                if (timeLeft <= 0) { return clearInterval(interval); }
+                var particleCount = 150 * (timeLeft / duration);
+                confetti({ ...defaults, particleCount, origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 }, colors: ['#FFD700', '#FF6B6B', '#FFFFFF'] });
+                confetti({ ...defaults, particleCount, origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 }, colors: ['#FFD700', '#FF9A4F', '#FFFFFF'] });
+                confetti({ ...defaults, particleCount, origin: { x: 0.5, y: 1 }, angle: 270, spread: 90, colors: ['#FFC0CB', '#FFFFFF', '#FFD700'] });
+            }, 250);
+        }
+
+        // पेज लोड होने पर वाला फंक्शन
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('from');
+            if (senderName && senderName.trim() !== "") {
+                const greetingElement = document.getElementById('greeting');
+                const decodedName = decodeURIComponent(senderName);
+                greetingElement.textContent = `रक्षाबंधन की हार्दिक शुभकामनाएँ`;
+                
+                const fromElement = document.createElement('p');
+                fromElement.textContent = `~ ${decodedName} की ओर से ~`;
+                fromElement.style.fontSize = '1.5em';
+                fromElement.style.color = '#d35400';
+                fromElement.style.fontWeight = 'bold';
+                fromElement.style.marginTop = '-10px';
+                greetingElement.parentNode.insertBefore(fromElement, greetingElement.nextSibling.nextSibling);
+                launchFireworks();
+            }
+        };
+
+        // व्हाट्सएप शेयर फंक्शन (हिंदी संदेश के साथ)
+        function shareOnWhatsApp() {
+            const nameInput = document.getElementById('nameInput');
+            const yourName = nameInput.value.trim();
+
+            if (yourName === "") {
+                alert("कृपया अपना शुभ नाम दर्ज करें!");
+                return;
+            }
+            
+            const encodedName = encodeURIComponent(yourName);
+            const baseUrl = window.location.origin + window.location.pathname;
+            const shareableLink = `${baseUrl}?from=${encodedName}`;
+
+            const message = `*${yourName}* की ओर से आपको रक्षाबंधन की हार्दिक शुभकामनाएँ! 💝✨\n\nइस विशेष संदेश को देखने के लिए नीचे दिए गए लिंक पर क्लिक करें:\n👇👇\n${shareableLink}`;
+
+            const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+
+</body>
+</html>
